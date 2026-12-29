@@ -29,8 +29,9 @@ The API is fully documented with **Swagger** and **Redoc**.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/django-blog-rest-api.git
-   cd django-blog-rest-api```
+   git clone https://github.com/rafkix/django-blog-rest-api.git
+   cd django-blog-rest-api
+   ```
 
 2. Create and activate virtual environment:
 
